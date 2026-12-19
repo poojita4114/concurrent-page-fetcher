@@ -22,7 +22,7 @@ A Python-based asynchronous web page fetcher built using asyncio and HTTPX. It f
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/poojita4114/concurrent-page-fetcher
 cd concurrent-page-fetcher
 ```
 
